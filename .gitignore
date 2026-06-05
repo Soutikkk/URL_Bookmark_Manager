@@ -1,0 +1,14 @@
+# Local database and backup
+bookmarks.json
+bookmarks.json.bak
+bookmarks_export.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
